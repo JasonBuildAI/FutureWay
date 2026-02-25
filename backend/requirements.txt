@@ -1,0 +1,11 @@
+
+fastapi==0.115.0
+uvicorn==0.32.0
+sqlalchemy==2.0.35
+pymysql==1.1.1
+cryptography==43.0.3
+pydantic==2.9.2
+pydantic-settings==2.6.0
+openai==1.52.0
+python-dotenv==1.0.1
+python-multipart==0.0.12
